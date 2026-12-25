@@ -49,13 +49,13 @@ retail-sales-prediction/
 ### 1️⃣ Clone the Repository
 
 ```bash
-git clone https://github.com/your-username/retail-sales-prediction.git
+git clone https://github.com/PrathamDodhiwala/Retail-Sales-Prediction.git
 ```
 
 ### 2️⃣ Navigate to the Project Folder
 
 ```bash
-cd retail-sales-prediction
+cd Retail-Sales-Prediction
 ```
 
 ### 3️⃣ Install Required Libraries
@@ -75,7 +75,7 @@ pip install streamlit pandas numpy matplotlib scikit-learn
 ## ▶️ Run the Application
 
 ```bash
-streamlit run retail_sales_prediction.py
+streamlit run "Retail Sales Prediction.py"
 ```
 
 ---
